@@ -1,5 +1,3 @@
-## Permissions
-
 BiomeLimits has several permissions, which helps you to manage users' plugin access.  
 > OP players has all permissions by default.
 
