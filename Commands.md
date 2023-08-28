@@ -1,5 +1,3 @@
-## Commands
-
 BiomeLimits has several commands, helping admins to set up plugin.
 
 ___
