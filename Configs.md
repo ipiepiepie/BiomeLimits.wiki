@@ -1,5 +1,3 @@
-## Configs
-
 BiomeLimits has several configs, to customize plugin for your needs.
 
 Here you can find all default configuration files with comments and template nodes.
